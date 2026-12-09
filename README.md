@@ -15,3 +15,7 @@ Arduino Uno, Pro Mini, Pro Micro or Leonardo.
 ## Write-Up
 
 Photos, video and the full story are on [woz.lol](https://woz.lol/ultrasonic-expression-pedal-build-guide/).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
